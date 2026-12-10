@@ -28,6 +28,7 @@ Isolated compute where AI agents run untrusted code: compared on cold start, iso
 - **[CodeSandbox SDK](https://codesandbox.io/docs/sdk)**: Firecracker, git-versioned FS, sub-second forking (rebranding as Together Code Sandbox).
 - **[Freestyle](https://freestyle.sh)**: Full Linux KVM VMs with real root for AI app builders.
 - **[Morph](https://morphllm.com)**: Fast-apply model for editing files in a sandbox via MCP (a layer, not a full host).
+- **[Tuist Sandboxes](https://tuist.dev/en/docs/guides/features/sandboxes)**: A VM per sandbox on Linux, or on Apple silicon Macs with Xcode and simulators for building, testing and running iOS and Mac apps; pause/resume with files and build products; CLI, REST API, MCP, Vercel AI SDK and Mastra adapters.
 
 ## Enterprise, cloud & API sandboxes
 Vendor test environments for building against a platform without touching production. → [full comparison](https://comparesandboxes.com/enterprise-sandboxes)
