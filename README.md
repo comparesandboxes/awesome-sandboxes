@@ -25,6 +25,7 @@ Isolated compute where AI agents run untrusted code: compared on cold start, iso
 - **[Blaxel](https://blaxel.ai)**: ~25ms resume from hibernation, $0 idle compute.
 - **[Runloop](https://www.runloop.ai)**: Enterprise coding-agent devboxes, SOC 2, 10K+ parallel, built-in SWE-bench.
 - **[Fly.io Machines](https://fly.io)**: microVMs, persistent ext4, ~300ms checkpoints, native MCP, zero idle cost.
+- **[Homemade](https://www.homemade.dev/ai-agent-sandbox)**: Each coding task runs in a Linux VM with its own kernel and disk. The CLI, HTTP API and MCP server support creating VMs, running commands and deleting the environment.
 - **[CodeSandbox SDK](https://codesandbox.io/docs/sdk)**: Firecracker, git-versioned FS, sub-second forking (rebranding as Together Code Sandbox).
 - **[Freestyle](https://freestyle.sh)**: Full Linux KVM VMs with real root for AI app builders.
 - **[Morph](https://morphllm.com)**: Fast-apply model for editing files in a sandbox via MCP (a layer, not a full host).
