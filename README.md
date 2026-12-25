@@ -28,6 +28,7 @@ Isolated compute where AI agents run untrusted code: compared on cold start, iso
 - **[CodeSandbox SDK](https://codesandbox.io/docs/sdk)**: Firecracker, git-versioned FS, sub-second forking (rebranding as Together Code Sandbox).
 - **[Freestyle](https://freestyle.sh)**: Full Linux KVM VMs with real root for AI app builders.
 - **[Morph](https://morphllm.com)**: Fast-apply model for editing files in a sandbox via MCP (a layer, not a full host).
+- **[Uno](https://uno.place/sandboxes/)**: Persistent Firecracker microVMs + Instant VMs (Compute 2.0 Cloud Hours Pool, flat monthly from $5/mo NL / $10 Americas with clean US exit IP, + VAT); idle sleep keeps memory at 0 cloud hours; 1-`curl` no-signup Instant Sandbox; #11/51 (49.96 s, $0.0011/workload) on Dec 18, 2026 ComputeSDK Dax.
 
 ## Enterprise, cloud & API sandboxes
 Vendor test environments for building against a platform without touching production. → [full comparison](https://comparesandboxes.com/enterprise-sandboxes)
