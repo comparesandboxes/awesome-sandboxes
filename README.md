@@ -27,6 +27,7 @@ Isolated compute where AI agents run untrusted code: compared on cold start, iso
 - **[Fly.io Machines](https://fly.io)**: microVMs, persistent ext4, ~300ms checkpoints, native MCP, zero idle cost.
 - **[CodeSandbox SDK](https://codesandbox.io/docs/sdk)**: Firecracker, git-versioned FS, sub-second forking (rebranding as Together Code Sandbox).
 - **[Freestyle](https://freestyle.sh)**: Full Linux KVM VMs with real root for AI app builders.
+- **[InstaBox](https://instabox.sh/docs/machines/linux)**: Linux VMs with root access, a persistent disk and an optional [desktop for browser agents](https://instabox.sh/docs/access/computer-use).
 - **[Morph](https://morphllm.com)**: Fast-apply model for editing files in a sandbox via MCP (a layer, not a full host).
 
 ## Enterprise, cloud & API sandboxes
