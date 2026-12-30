@@ -28,7 +28,7 @@ Isolated compute where AI agents run untrusted code: compared on cold start, iso
 - **[CodeSandbox SDK](https://codesandbox.io/docs/sdk)**: Firecracker, git-versioned FS, sub-second forking (rebranding as Together Code Sandbox).
 - **[Freestyle](https://freestyle.sh)**: Full Linux KVM VMs with real root for AI app builders.
 - **[Morph](https://morphllm.com)**: Fast-apply model for editing files in a sandbox via MCP (a layer, not a full host).
-- **[Microsandbox](https://microsandbox.dev)**: Managed cloud microVMs from $0.035/hr (4 vCPU/8 GiB Shared), disk snapshots, persistent volumes, host-side TLS secret substitution, BYOC/VPC, plus an open-source (Apache-2.0) local runtime.
+- **[Microsandbox](https://microsandbox.dev)**: Managed cloud microVMs with per-second billing, disk snapshots, persistent volumes, host-side TLS secret substitution, BYOC/VPC, plus an open-source (Apache-2.0) local runtime.
 
 ## Enterprise, cloud & API sandboxes
 Vendor test environments for building against a platform without touching production. → [full comparison](https://comparesandboxes.com/enterprise-sandboxes)
