@@ -4,7 +4,7 @@
   "source": "https://comparesandboxes.com",
   "license": "CC-BY-4.0",
   "as_of": "2026-07-26",
-  "count": 20,
+  "count": 21,
   "fields": [
     "slug",
     "name",
@@ -192,6 +192,23 @@
       "deploymentModel": "Managed cloud",
       "officialUrl": "https://codesandbox.io/docs/sdk",
       "lastVerified": "2026-07-26"
+    },
+    {
+      "slug": "microsandbox",
+      "name": "Microsandbox",
+      "pillar": "ai",
+      "category": "AI code-execution sandbox",
+      "isolation": "microVM",
+      "coldStartMs": 320,
+      "pricePerVcpuHr": 0.007,
+      "gpu": false,
+      "freeTier": "$10 cloud trial + $0 local (Apache-2.0)",
+      "mcpSupport": true,
+      "persistence": "Disk snapshots, clones, persistent volumes (cloud); memory forks (local)",
+      "sessionLimit": "Persistent (storage-only when stopped)",
+      "deploymentModel": "Managed cloud + BYOC/VPC + local (macOS/Linux/Windows)",
+      "officialUrl": "https://microsandbox.dev",
+      "lastVerified": "2026-12-30"
     },
     {
       "slug": "salesforce",
